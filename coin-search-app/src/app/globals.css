@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apply a dark theme by default */
+body {
+  background-color: theme('colors.primary-black');
+  color: theme('colors.primary-white');
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Utility classes for specific black/white elements if needed, 
+   but generally Tailwind classes should be used directly in components. */
+.bg-primary-black { background-color: theme('colors.primary-black'); }
+.bg-secondary-black { background-color: theme('colors.secondary-black'); }
+.bg-primary-white { background-color: theme('colors.primary-white'); }
+.bg-secondary-white { background-color: theme('colors.secondary-white'); }
+.text-primary-black { color: theme('colors.primary-black'); }
+.text-secondary-black { color: theme('colors.secondary-black'); }
+.text-primary-white { color: theme('colors.primary-white'); }
+.text-secondary-white { color: theme('colors.secondary-white'); }
+.text-accent-gray { color: theme('colors.accent-gray'); }
